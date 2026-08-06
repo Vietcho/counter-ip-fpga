@@ -1,0 +1,15 @@
+# Chuan hoa line ending: trong repo luon la LF, checkout theo OS
+* text=auto
+
+*.vhd  text
+*.vhdl text
+*.v    text
+*.sv   text
+*.xdc  text
+*.tcl  text
+*.md   text
+
+# File binary - khong dung dau
+*.bit  binary
+*.dcp  binary
+*.wdb  binary

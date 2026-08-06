@@ -1,0 +1,25 @@
+# File sinh tu dong cua Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+.Xil/
+xsim.dir/
+
+# File output
+*.jou
+*.log
+*.dcp
+*.bit
+*.wdb
+*.pb
+*.str
+
+# File project (phu thuoc duong dan tuyet doi)
+*.xpr
+
+# He dieu hanh
+Thumbs.db
+desktop.ini
